@@ -70,7 +70,10 @@ export const PRODUCTOS = [
     desc: 'Servilletas de mesa Elite, 33 × 33 cm.',
     color: '#FFFFFF', envase: 'rollo', foto: 'elite-servilletas-200.webp',
     aromas: null,
-    formatos: [{ nombre: '200 unidades', precio: 2990 }],
+    formatos: [
+      { nombre: '200 unidades', precio: 2990, foto: 'elite-servilletas-200.webp' },
+      { nombre: '50 unidades', precio: 990, foto: 'elite-serv-mesa-50.webp' },
+    ],
     advertencias: [],
   },
   {
@@ -86,7 +89,10 @@ export const PRODUCTOS = [
     desc: 'Toalla de papel Nova Ultra, más absorbente, en mega rollos.',
     color: '#FFFFFF', envase: 'rollo', foto: 'nova-ultra.webp',
     aromas: null,
-    formatos: [{ nombre: '2 rollos', precio: 4490, antes: 4990 }],
+    formatos: [
+      { nombre: '2 rollos', precio: 4490, antes: 4990, foto: 'nova-ultra.webp' },
+      { nombre: '16 rollos', precio: 22990, foto: 'nova-ultra-16.webp' },
+    ],
     advertencias: [],
   },
   {
@@ -151,6 +157,136 @@ export const PRODUCTOS = [
     aromas: null,
     formatos: [
       { nombre: '3 cajas', precio: 2590 },
+    ],
+    advertencias: [],
+  },
+
+  {
+    id: 'elite-ultra-50', marca: 'Elite', cat: 'papel', nombre: 'Papel higiénico Elite Ultra Suave doble hoja 50 m',
+    desc: 'Rollos de 50 metros: duran más que los tradicionales.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-us50-4.webp', destacado: true,
+    aromas: null,
+    formatos: [
+      { nombre: '4 rollos', precio: 3990, foto: 'elite-us50-4.webp' },
+      { nombre: '8 rollos', precio: 7490, foto: 'elite-us50-8.webp' },
+      { nombre: '12 rollos', precio: 10490, antes: 11490, foto: 'elite-us50-12.webp' },
+      { nombre: '18 rollos', precio: 14990, foto: 'elite-us50-18.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-ultra-25', marca: 'Elite', cat: 'papel', nombre: 'Papel higiénico Elite Ultra Suave doble hoja 25 m',
+    desc: 'Doble hoja suave, rollos de 25 metros.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-us25-12.webp',
+    aromas: null,
+    formatos: [
+      { nombre: '4 rollos', precio: 2190, foto: 'elite-us25-4.webp' },
+      { nombre: '12 rollos', precio: 5990, foto: 'elite-us25-12.webp' },
+      { nombre: '24 rollos', precio: 10990, antes: 11990, foto: 'elite-us25-24.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-soft-strong', marca: 'Elite', cat: 'papel', nombre: 'Papel higiénico Elite Soft & Strong triple hoja',
+    desc: 'Triple hoja: más suave y más resistente.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-strong-4.webp', nuevo: true,
+    aromas: null,
+    formatos: [
+      { nombre: '4 rollos', precio: 3490, foto: 'elite-strong-4.webp' },
+      { nombre: '12 rollos', precio: 9490, foto: 'elite-strong-12.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-deco-maxi', marca: 'Elite', cat: 'papel', nombre: 'Toalla de papel Elite Deco Maxirollo',
+    desc: 'Toalla de papel con diseño, en maxirollo.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-deco-maxi-2.webp',
+    aromas: null,
+    formatos: [
+      { nombre: '1 rollo', precio: 1990, foto: 'elite-deco-maxi-1.webp' },
+      { nombre: '2 rollos', precio: 3690, foto: 'elite-deco-maxi-2.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-profesional', marca: 'Elite', cat: 'papel', nombre: 'Toalla de papel Elite Professional doble hoja',
+    desc: 'Rollos industriales de 200 m para negocios, oficinas o casas con mucho uso.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-profesional-200.webp',
+    aromas: null,
+    formatos: [
+      { nombre: '2 rollos de 200 m', precio: 15990, foto: 'elite-profesional-200.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-serv-deco', marca: 'Elite', cat: 'papel', nombre: 'Servilletas Elite Deco Design doble hoja',
+    desc: 'Servilletas doble hoja con diseño, para la mesa o una celebración.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-serv-deco.webp', nuevo: true,
+    aromas: null,
+    formatos: [
+      { nombre: '20 unidades', precio: 1490, foto: 'elite-serv-deco.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-serv-coctel', marca: 'Elite', cat: 'papel', nombre: 'Servilletas Elite cóctel una hoja',
+    desc: 'Servilletas pequeñas para picoteos y cumpleaños.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-serv-coctel.webp',
+    aromas: null,
+    formatos: [
+      { nombre: '1 paquete', precio: 1290, foto: 'elite-serv-coctel.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-panuelos-triple', marca: 'Elite', cat: 'papel', nombre: 'Pañuelos Elite triple hoja',
+    desc: 'Pañuelos de bolsillo triple hoja, 10 por paquete.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-pan-triple-6.webp',
+    aromas: null,
+    formatos: [
+      { nombre: '6 paquetes', precio: 1990, foto: 'elite-pan-triple-6.webp' },
+      { nombre: '9 paquetes', precio: 2790, foto: 'elite-pan-triple-9.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-panuelos-bolsa', marca: 'Elite', cat: 'papel', nombre: 'Pañuelos faciales Elite doble hoja en bolsa',
+    desc: 'Tripack de bolsas con 50 pañuelos cada una.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-pan-bolsa-3x50.webp',
+    aromas: null,
+    formatos: [
+      { nombre: '3 bolsas de 50', precio: 2290, foto: 'elite-pan-bolsa-3x50.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'elite-panuelos-disney', marca: 'Elite', cat: 'papel', nombre: 'Pañuelos faciales Elite Disney',
+    desc: 'Tripack de cajas con diseños Disney, 90 pañuelos cada una.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'elite-pan-disney.webp', nuevo: true,
+    aromas: null,
+    formatos: [
+      { nombre: '3 cajas de 90', precio: 3290, foto: 'elite-pan-disney.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'nova-clasica-gigante', marca: 'Nova', cat: 'papel', nombre: 'Toalla de papel Nova Clásica Gigante',
+    desc: 'Rollo gigante de 70 metros.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'nova-clasica-gigante.webp',
+    aromas: null,
+    formatos: [
+      { nombre: '1 rollo 70 m', precio: 2490, foto: 'nova-clasica-gigante.webp' },
+      { nombre: '8 rollos', precio: 17990, antes: 19490, foto: 'nova-gigante-8.webp' },
+    ],
+    advertencias: [],
+  },
+  {
+    id: 'nova-mega-gigante', marca: 'Nova', cat: 'papel', nombre: 'Toalla de papel Nova Clásica Mega Gigante',
+    desc: 'El rollo más grande de Nova Clásica, absorbente y resistente.',
+    color: '#FFFFFF', envase: 'rollo', foto: 'nova-mega-gigante.webp', nuevo: true,
+    aromas: null,
+    formatos: [
+      { nombre: '1 rollo', precio: 3490, foto: 'nova-mega-gigante.webp' },
     ],
     advertencias: [],
   },

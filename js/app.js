@@ -236,7 +236,7 @@ function fotoMarca(m) {
 }
 
 function portadaHTML() {
-  const vitrina = PRODUCTOS.filter(p => p.destacado && p.foto).slice(0, 3);
+  const vitrina = PRODUCTOS.filter(p => p.destacado && p.foto).filter((p, i, a) => a.findIndex(x => x.marca === p.marca) === i).slice(0, 3);
   const beneficios = [
     ['camion', 'Despacho a domicilio', TIENDA.despachoGratisDesde ? 'Gratis sobre ' + peso(TIENDA.despachoGratisDesde) : 'En tu comuna'],
     ['chat', 'Pide por WhatsApp', 'Te confirmamos al tiro'],
