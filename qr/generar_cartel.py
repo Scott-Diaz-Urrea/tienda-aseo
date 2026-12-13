@@ -3,7 +3,7 @@ sys.path.insert(0, sys.argv[2])
 import segno
 from PIL import Image, ImageDraw, ImageFont
 out = sys.argv[1]
-URL = 'https://scott-diaz-urrea.github.io/carbon-lector/tienda-aseo/'
+URL = 'https://scott-diaz-urrea.github.io/tienda-aseo/'
 W, H = 1748, 2480
 OSC, VERDE, CLARO, CORAL, GRIS = (10,79,70), (15,123,108), (228,244,239), (255,122,89), (90,100,110)
 F = 'C:/Windows/Fonts/'
@@ -40,7 +40,7 @@ for i, t in enumerate(['Las marcas que conoces', 'Despacho a domicilio', 'Packs 
     d.ellipse([cx-24, cy-24, cx+24, cy+24], fill=VERDE)
     d.line([(cx-12, cy), (cx-3, cy+10), (cx+13, cy-10)], fill='white', width=7)
     d.text((295, y), t, font=f(B, 62), fill=OSC)
-centro(2370, 'scott-diaz-urrea.github.io/carbon-lector/tienda-aseo', f(R, 40), GRIS)
+centro(2370, 'scott-diaz-urrea.github.io/tienda-aseo', f(R, 40), GRIS)
 im.save(out + '/cartel-puesto.png', dpi=(300, 300))
 im.save(out + '/cartel-puesto.pdf', resolution=300)
 qr.save(out + '/qr-tienda.png', scale=20, border=4, dark=OSC)

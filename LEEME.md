@@ -4,6 +4,10 @@ Catálogo web instalable en el celular. Los pedidos llegan por WhatsApp. No usa 
 cuentas ni base de datos. El carrito, el último pedido y los datos de entrega quedan
 guardados en el celular de cada cliente.
 
+Publicada en **https://scott-diaz-urrea.github.io/tienda-aseo/** (GitHub Pages, rama `main`).
+Para probarla en el computador: `python -m http.server 8771` dentro de esta carpeta y abrir
+`http://localhost:8771` (los módulos de JavaScript no cargan abriendo `index.html` directo).
+
 ## Qué hay que cambiar para usarla de verdad
 
 Todo está en **`js/datos.js`**:
